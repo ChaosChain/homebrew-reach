@@ -16,7 +16,7 @@ Then run:
 reach
 ```
 
-This installs the same signed and notarized program as the [Reach releases](https://github.com/ChaosChain/reach/releases). On Linux and other computers, [build it from source](https://github.com/ChaosChain/reach#get-it).
+This installs the same signed and notarized program as the [Reach releases](https://github.com/ChaosChain/reach/releases). The same page has ready-made programs for Linux. On other computers, [build it from source](https://github.com/ChaosChain/reach#get-it).
 
 ## Update
 
