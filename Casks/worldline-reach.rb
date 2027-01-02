@@ -1,6 +1,6 @@
 cask "worldline-reach" do
-  version "0.3.0"
-  sha256 "78387681c94c9c9a5cab680504e15aba6391a12de53d11922b5a8dec7c994e45"
+  version "0.3.1"
+  sha256 "83a83a852203fd8ea58279e96eca05e64eb253b43b5802fcb63ce5e46c977df7"
 
   url "https://github.com/ChaosChain/reach/releases/download/v#{version}/reach-#{version}-macos-arm64.zip"
   name "Worldline Reach"
